@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tablero Retos IA</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Tablero de Retos IA</h1>
+
+        <section class="form-section">
+            <h2>Crear nuevo reto</h2>
+            <input id="titulo" placeholder="Título" />
+            <textarea id="descripcion" placeholder="Descripción corta"></textarea>
+            <input id="categoria" placeholder="Categoría (salud, educación, negocios...)" />
+            <select id="dificultad">
+                <option value="bajo">Bajo</option>
+                <option value="medio">Medio</option>
+                <option value="alto">Alto</option>
+            </select>
+            <button id="btn-crear">Crear reto</button>
+        </section>
+
+        <section class="filter-section">
+            <h3>Filtrar</h3>
+            <input id="filter-categoria" placeholder="Categoría" />
+            <select id="filter-dificultad">
+                <option value="">-- Dificultad --</option>
+                <option value="bajo">Bajo</option>
+                <option value="medio">Medio</option>
+                <option value="alto">Alto</option>
+            </select>
+            <button id="btn-filtrar">Aplicar filtro</button>
+            <button id="btn-limpiar">Limpiar filtros</button>
+        </section>
+
+        <section class="list-section">
+            <h2>Retos</h2>
+            <div id="lista-retos"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
